@@ -69,9 +69,8 @@ They represent a typical document which we already store into CERN MONIT, all of
 are taken from CERN MONIT ES instance.
 
 
-### References
-
-[1] https://its.cern.ch/jira/browse/CMSMONIT-65
-[2] https://github.com/dmwm/WMCore/pull/8974
-[3] https://github.com/dmwm/CMSMonitoring/blob/master/src/python/CMSMonitoring/Validator.py
-[4] https://github.com/dmwm/CMSMonitoring/tree/master/schemas
+### References 
+1. https://its.cern.ch/jira/browse/CMSMONIT-65
+2. https://github.com/dmwm/WMCore/pull/8974
+3. https://github.com/dmwm/CMSMonitoring/blob/master/src/python/CMSMonitoring/Validator.py
+4. https://github.com/dmwm/CMSMonitoring/tree/master/schemas
