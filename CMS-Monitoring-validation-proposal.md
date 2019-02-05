@@ -5,8 +5,8 @@ send to CERN MONIT system. We describe a proposal how to enforce validation
 of CMS documents from all CMS sub-system.
 
 ### Current setup
-At the moment there is to our knowledge a common validation procedure to
-documents we send to CERN MONIT infrastructure. But we do rely on common
+At the moment there is no common validation procedure exists in CMS to send
+documents to CERN MONIT infrastructure. But we do rely on common
 interface for sending documents. It is based on Stomp AMQ mechanism. We do
 have sparse StompAMQ modules around in CMS code which are under consolidation,
 see this discussion [1] and corresponding PR [2]. All documents we send
